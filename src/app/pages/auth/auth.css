@@ -1,0 +1,21 @@
+.header nav {
+    width: 100%;
+    height: fit-content;
+    background-color: var(--grey-900);
+    color: white;
+    text-align: center;
+    padding: var(--spacing-300) 0;
+    border-radius: 0 0 var(--spacing-100) var(--spacing-100);
+}
+
+.main {
+    padding: var(--spacing-300) var(--spacing-200);
+}
+
+
+
+@media (min-width: 798px) {
+    .header nav {
+        display: none;
+    }
+}
